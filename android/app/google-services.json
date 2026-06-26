@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651288618681",
+    "project_id": "sahtati-82a35",
+    "storage_bucket": "sahtati-82a35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651288618681:android:77f9f3247eb3b494b49d68",
+        "android_client_info": {
+          "package_name": "com.example.tow_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFRufI0f1tzhQF_J176h0d2Xqm2bCYQs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
